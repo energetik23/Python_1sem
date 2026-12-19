@@ -46,7 +46,7 @@ class Operation(Product):
         return self.__transaction_id
 
     def calc_cost(self):
-        # стоимость 1 операции
+        # стоимость 1 операции - кол-во товара * на цену 1 единицы
         return self.quantity * self.unit_price
 
     def __str__(self):
