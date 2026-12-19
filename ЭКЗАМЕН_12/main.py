@@ -55,7 +55,7 @@ class Operation(Product):
             who = "нет"
         return self.get_id() + " " + self.movement_type + " " + self.show() + ", контрагент: " + who
 
-    # операции равны, если у них 1 id
+    # операции равны, если у них 1 id - сравниваем кароче
     def __eq__(self, other):
         if not isinstance(other, Operation):
             return False
