@@ -198,7 +198,7 @@ def save_result(filename, result):
 
 
 def main():
-    #тестыыыыыы
+    #проверииии
     try:
         data = read_data("V_12_data.json")
         operations = create_operations(data)
